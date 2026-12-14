@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEFAULT (day) colors. Night-mode versions are in values-night/colors.xml -->
+<resources>
+    <color name="auth_primary">#1565C0</color>
+    <color name="auth_primary_dark">#0D47A1</color>
+    <color name="auth_on_primary">#FFFFFF</color>
+    <color name="auth_background">#F5F9FF</color>
+    <color name="auth_surface">#FFFFFF</color>
+    <color name="auth_text">#212121</color>
+    <color name="auth_text_secondary">#607D8B</color>
+    <color name="auth_border">#BBDEFB</color>
+    <color name="auth_link">#1565C0</color>
+    <color name="auth_icon_tint">#1565C0</color>
+    <color name="auth_error">#C62828</color>
+    <color name="auth_disabled">#B0BEC5</color>
+</resources>

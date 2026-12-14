@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEFAULT (English) strings. Urdu versions are in values-ur/strings.xml -->
+<resources>
+    <string name="app_name" translatable="false">StudyHub</string>
+    <string name="tagline">Learn. Connect. Grow.</string>
+    <string name="logo_description">StudyHub logo</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="hint_identifier">Email or username</string>
+    <string name="hint_password">Password</string>
+    <string name="show_password">Show password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="link_forgot">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="demo_hint" translatable="false">Demo account: demo@studyhub.com / Demo@123</string>
+
+    <!-- Register -->
+    <string name="register_title">Create Account</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="btn_back_to_login">Back to Login</string>
+
+    <!-- Forgot / reset password -->
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_instruction">Enter your registered email. We will send you a reset link.</string>
+    <string name="btn_send_reset">Send Reset Link</string>
+    <string name="reset_title">Reset Password</string>
+    <string name="reset_instruction">Create a new password for %1$s</string>
+    <string name="hint_new_password">New password</string>
+    <string name="btn_reset">Reset Password</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="dashboard_subtitle">Choose a module to continue</string>
+    <string name="module_courses">Courses</string>
+    <string name="module_assignments">Assignments</string>
+    <string name="module_schedule">Schedule</string>
+    <string name="module_grades">Grades</string>
+    <string name="module_notifications">Notifications</string>
+    <string name="module_profile">Profile</string>
+    <string name="module_coming_soon">%1$s module is coming soon</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_username">Username</string>
+    <string name="label_status">Status</string>
+    <string name="status_active">Active student</string>
+    <string name="btn_logout">Logout</string>
+    <string name="logout_success">You have been logged out</string>
+
+    <!-- Validation errors and messages -->
+    <string name="error_required">This field is required</string>
+    <string name="error_name_short">Name must be at least 3 characters</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_password_rule">Password must be 6+ characters with a letter and a digit</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_email_exists">This email is already registered</string>
+    <string name="error_login_failed">Incorrect email/username or password</string>
+    <string name="error_email_not_found">No account found with this email</string>
+    <string name="msg_register_success">Account created. Please log in.</string>
+    <string name="msg_reset_link_sent">Reset link sent to %1$s (simulated)</string>
+    <string name="msg_password_updated">Password updated. Please log in.</string>
+</resources>
